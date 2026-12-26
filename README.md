@@ -103,9 +103,9 @@ Cohen's kappa = 0.9556584505802508
 # Results - Image Classification
 
 ## Decision Tree
-![Classification Image for Decision Tree](/results/decision_tree/decision tree classification.png)
-![Comparison between classification and true image - Decision Tree](/results/decision_tree/decision tree comparison.png)
-![Overlay between classification and true image - Decision Tree](/results/decision_tree/decision tree overlay.png)
+![Classification Image for Decision Tree](/results/decision_tree/decision%20tree%20classification.png)
+![Comparison between classification and true image - Decision Tree](/results/decision_tree/decision%20tree%20comparison.png)
+![Overlay between classification and true image - Decision Tree](/results/decision_tree/decision%20tree%20overlay.png)
 
 
 ## Random Forest
