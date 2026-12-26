@@ -23,4 +23,95 @@ On this, we will train and evaluate the following Machine Learning models:
 # Requirements
 Every Jupyter notebook file contains the necessary requirements, in order to be run.
 
-# Results
+# Results - Metrics
+
+## Decision Tree
+              precision    recall  f1-score   support
+
+       water   0.975000  0.972915  0.973956      1403
+       urban   0.950450  0.950450  0.950450      1332
+      forest   0.974383  0.979278  0.976824      3185
+        rock   0.946322  0.950100  0.948207       501
+        land   0.898104  0.867277  0.882421       437
+
+    accuracy                       0.963109      6858
+   macro avg   0.948852  0.944004  0.946372      6858
+weighted avg   0.962950  0.963109  0.963009      6858
+
+Cohen's kappa = 0.9468781253695028
+
+## Random Forest
+              precision    recall  f1-score   support
+
+       water   0.981362  0.975766  0.978556      1403
+       urban   0.959970  0.972222  0.966057      1332
+      forest   0.980649  0.986499  0.983566      3185
+        rock   0.977642  0.960080  0.968781       501
+        land   0.942584  0.901602  0.921637       437
+
+    accuracy                       0.974191      6858
+   macro avg   0.968442  0.959234  0.963720      6858
+weighted avg   0.974133  0.974191  0.974114      6858
+
+Cohen's kappa = 0.9628152775501128
+
+## eXtreme Gradient Boosting
+              precision    recall  f1-score   support
+
+       water   0.983571  0.981468  0.982519      1403
+       urban   0.975225  0.975225  0.975225      1332
+      forest   0.985345  0.992151  0.988736      3185
+        rock   0.985915  0.978044  0.981964       501
+        land   0.962085  0.929062  0.945285       437
+
+    accuracy                       0.981627      6858
+   macro avg   0.978428  0.971190  0.974746      6858
+weighted avg   0.981576  0.981627  0.981576      6858
+
+Cohen's kappa = 0.9735309961387653
+
+## Support Vector Machine
+              precision    recall  f1-score   support
+
+       water   0.979971  0.976479  0.978222      1403
+       urban   0.952802  0.969970  0.961310      1332
+      forest   0.968563  0.967347  0.967955      3185
+        rock   0.991718  0.956088  0.973577       501
+        land   0.825000  0.830664  0.827822       437
+
+    accuracy                       0.960192      6858
+   macro avg   0.943611  0.940109  0.941777      6858
+weighted avg   0.960380  0.960192  0.960246      6858
+
+Cohen's kappa = 0.9427430889729083
+
+## K-Nearest Neighboursù
+              precision    recall  f1-score   support
+
+       water   0.984263  0.980756  0.982506      1403
+       urban   0.961625  0.959459  0.960541      1332
+      forest   0.974479  0.983046  0.978743      3185
+        rock   0.966068  0.966068  0.966068       501
+        land   0.906475  0.864989  0.885246       437
+
+    accuracy                       0.969233      6858
+   macro avg   0.958582  0.950863  0.954621      6858
+weighted avg   0.969036  0.969233  0.969094      6858
+
+Cohen's kappa = 0.9556584505802508
+
+# Results - Image Classification
+
+## Decision Tree
+![Classification Image for Decision Tree](/results/decision_tree/decision tree classification.png)
+![Comparison between classification and true image - Decision Tree](/results/decision_tree/decision tree comparison.png)
+![Overlay between classification and true image - Decision Tree](/results/decision_tree/decision tree overlay.png)
+
+
+## Random Forest
+
+## eXtreme Gradient Boosting
+
+## Support Vector Machine
+
+## K-Nearest Neighbours
