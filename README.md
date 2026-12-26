@@ -26,7 +26,7 @@ Every Jupyter notebook file contains the necessary requirements, in order to be 
 # Results - Metrics
 
 ## Decision Tree
-              
+```              
               precision    recall  f1-score   support
 
        water   0.975000  0.972915  0.973956      1403
@@ -40,9 +40,9 @@ Every Jupyter notebook file contains the necessary requirements, in order to be 
 weighted avg   0.962950  0.963109  0.963009      6858
 
 Cohen's kappa = 0.9468781253695028
-
+```
 ## Random Forest
-              
+```              
               precision    recall  f1-score   support
 
        water   0.981362  0.975766  0.978556      1403
@@ -56,9 +56,9 @@ Cohen's kappa = 0.9468781253695028
 weighted avg   0.974133  0.974191  0.974114      6858
 
 Cohen's kappa = 0.9628152775501128
-
+```
 ## eXtreme Gradient Boosting
-              
+```              
               precision    recall  f1-score   support
 
        water   0.983571  0.981468  0.982519      1403
@@ -72,9 +72,9 @@ Cohen's kappa = 0.9628152775501128
 weighted avg   0.981576  0.981627  0.981576      6858
 
 Cohen's kappa = 0.9735309961387653
-
+```
 ## Support Vector Machine
-
+```
               precision    recall  f1-score   support
 
        water   0.979971  0.976479  0.978222      1403
@@ -88,9 +88,9 @@ Cohen's kappa = 0.9735309961387653
 weighted avg   0.960380  0.960192  0.960246      6858
 
 Cohen's kappa = 0.9427430889729083
-
+```
 ## K-Nearest Neighbours
-
+```
               precision    recall  f1-score   support
 
        water   0.984263  0.980756  0.982506      1403
@@ -104,7 +104,7 @@ Cohen's kappa = 0.9427430889729083
 weighted avg   0.969036  0.969233  0.969094      6858
 
 Cohen's kappa = 0.9556584505802508
-
+```
 # Results - Image Classification
 
 ## Decision Tree
@@ -112,11 +112,22 @@ Cohen's kappa = 0.9556584505802508
 ![Comparison between classification and true image - Decision Tree](/results/decision_tree/decision%20tree%20comparison.png)
 ![Overlay between classification and true image - Decision Tree](/results/decision_tree/decision%20tree%20overlay.png)
 
-
 ## Random Forest
+![Classification Image for Random Forest](/results/random_forest/random%20forest%20classification.png)
+![Comparison between classification and true image - Random Forest](/results/random_forest/random%20forest%20comparison.png)
+![Overlay between classification and true image - Random Forest](/results/random_forest/random%20forest%20overlay.png)
 
 ## eXtreme Gradient Boosting
+![Classification Image for XGB](/results/xgb/xgb%20classification.png)
+![Comparison between classification and true image - XGB](/results/xgb/xgb%20comparison.png)
+![Overlay between classification and true image - XGB](/results/xgb/xgb%20overlay.png)
 
 ## Support Vector Machine
+![Classification Image for SVM](/results/svm/svm%20classification.png)
+![Comparison between classification and true image - SVM](/results/svm/svm%20comparison.png)
+![Overlay between classification and true image - SVM](/results/svm/svm%20overlay.png)
 
 ## K-Nearest Neighbours
+![Classification Image for KNN](/results/knn/knn%20classification.png)
+![Comparison between classification and true image - KNN](/results/knn/knn%20comparison.png)
+![Overlay between classification and true image - KNN](/results/knn/knn%20overlay.png)
