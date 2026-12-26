@@ -18,6 +18,7 @@ On this, we will train and evaluate the following Machine Learning models:
 - K Nearest Neighbours
 
 # Structure
+```
 │   Data preprocessing for Machine Learning models.ipynb
 │   Machine Learning for Image Classification in Remote Sensing.ipynb
 │   README.md
@@ -53,7 +54,7 @@ On this, we will train and evaluate the following Machine Learning models:
             xgb classification.png
             xgb comparison.png
             xgb overlay.png
-
+```
 # Requirements
 Every Jupyter notebook file contains the necessary requirements, in order to be run.
 
