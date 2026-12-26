@@ -18,7 +18,41 @@ On this, we will train and evaluate the following Machine Learning models:
 - K Nearest Neighbours
 
 # Structure
-
+│   Data preprocessing for Machine Learning models.ipynb
+│   Machine Learning for Image Classification in Remote Sensing.ipynb
+│   README.md
+│
+├───dataset
+│       AOI_2024_composite_image.tif
+│       study_area.geojson
+│       training_polygons.geojson
+│       training_samples.csv
+│
+└───results
+    ├───decision_tree
+    │       decision tree classification.png
+    │       decision tree comparison.png
+    │       decision tree overlay.png
+    │
+    ├───knn
+    │       knn classification.png
+    │       knn comparison.png
+    │       knn overlay.png
+    │
+    ├───random_forest
+    │       random forest classification.png
+    │       random forest comparison.png
+    │       random forest overlay.png
+    │
+    ├───svm
+    │       svm classification.png
+    │       svm comparison.png
+    │       svm overlay.png
+    │
+    └───xgb
+            xgb classification.png
+            xgb comparison.png
+            xgb overlay.png
 
 # Requirements
 Every Jupyter notebook file contains the necessary requirements, in order to be run.
